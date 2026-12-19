@@ -1,16 +1,16 @@
 {
-  "versionCode": 13,
-  "versionName": "0.0.1",
-  "apkUrl": "https://aka.doubaocdn.com/s/CFlCzTAp1V",
+  "versionCode": 14,
+  "versionName": "0.0.2",
+  "apkUrl": "https://aka.doubaocdn.com/s/2YcvwdYHth",
   "apkUrls": [
-    "https://aka.doubaocdn.com/s/CFlCzTAp1V",
-    "https://raw.githubusercontent.com/mod1900/marvis-gateway-updates/main/apk/MarvisGateway_0.0.1.apk",
-    "https://cdn.jsdelivr.net/gh/mod1900/marvis-gateway-updates@main/apk/MarvisGateway_0.0.1.apk.b64",
-    "https://raw.githubusercontent.com/mod1900/marvis-gateway-updates/main/apk/MarvisGateway_0.0.1.apk.b64",
-    "https://fastly.jsdelivr.net/gh/mod1900/marvis-gateway-updates@main/apk/MarvisGateway_0.0.1.apk.b64"
+    "https://aka.doubaocdn.com/s/2YcvwdYHth",
+    "https://raw.githubusercontent.com/mod1900/marvis-gateway-updates/main/apk/MarvisGateway_0.0.2.apk",
+    "https://cdn.jsdelivr.net/gh/mod1900/marvis-gateway-updates@main/apk/MarvisGateway_0.0.2.apk.b64",
+    "https://raw.githubusercontent.com/mod1900/marvis-gateway-updates/main/apk/MarvisGateway_0.0.2.apk.b64",
+    "https://fastly.jsdelivr.net/gh/mod1900/marvis-gateway-updates@main/apk/MarvisGateway_0.0.2.apk.b64"
   ],
-  "sha256": "fcf8fc8d1aca94388721f364173943e183c4ab3f70fcb8202902e8e148701d23",
+  "sha256": "c7b62311bbbb3742fc65ccefd8d3f9e98bd388703804a148a696e778f9dc3118",
   "sizeBytes": 9332892,
   "forceUpdate": false,
-  "notes": "v0.0.1：\n• 多账号：可保存多个 QQ / 微信账号，一键切换，移除当前账号自动切到下一个；旧单账号数据自动迁移。\n• 4100404 风控防护：被拦账号冷却 60 秒，期间不再打上游；有其它账号时自动切换重试；自检 5 秒节流。\n• 应用内更新：启动自动检查 + 设置页「版本与更新」，下载后校验 SHA-256 再交给系统安装。\n• 性能：账号令牌常驻内存，网关每条请求不再读盘 / 解密 Keystore。\n• 版本号重新从 0.0.1 开始，以后每次只加最后一位。"
+  "notes": "v0.0.2：修复「登录另一个账号，原账号被退出」\n• 每个账号使用独立的设备标识（guid，客户端实例 ID）：每次添加账号都新生成一枚，随账号保存，刷新 / 对话 / 出票都用它自己的 guid，不再互顶号。\n• 登录兑换补齐设备头（X-Device-GUID / Ual-Access-Login-Type / Marvis-Protocol-Version / Ual-Access-MarvisExt），和设备上下文一致。\n• 登录页每次清掉残留 WebView Cookie，添加账号不再沿用上一个账号的会话。\n• 登录失效的账号不再被静默删除：保留在列表里标红「登录已失效」，可点「重新登录」或移除。\n• 提示：从 0.0.1 升级后，之前被顶掉的账号请点一次「重新登录」（或移除后重新添加）；原账号不用动。"
 }
