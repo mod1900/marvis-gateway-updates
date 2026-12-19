@@ -1,0 +1,16 @@
+{
+  "versionCode": 13,
+  "versionName": "0.0.1",
+  "apkUrl": "https://aka.doubaocdn.com/s/CFlCzTAp1V",
+  "apkUrls": [
+    "https://aka.doubaocdn.com/s/CFlCzTAp1V",
+    "https://raw.githubusercontent.com/mod1900/marvis-gateway-updates/main/apk/MarvisGateway_0.0.1.apk",
+    "https://cdn.jsdelivr.net/gh/mod1900/marvis-gateway-updates@main/apk/MarvisGateway_0.0.1.apk.b64",
+    "https://raw.githubusercontent.com/mod1900/marvis-gateway-updates/main/apk/MarvisGateway_0.0.1.apk.b64",
+    "https://fastly.jsdelivr.net/gh/mod1900/marvis-gateway-updates@main/apk/MarvisGateway_0.0.1.apk.b64"
+  ],
+  "sha256": "fcf8fc8d1aca94388721f364173943e183c4ab3f70fcb8202902e8e148701d23",
+  "sizeBytes": 9332892,
+  "forceUpdate": false,
+  "notes": "v0.0.1：\n• 多账号：可保存多个 QQ / 微信账号，一键切换，移除当前账号自动切到下一个；旧单账号数据自动迁移。\n• 4100404 风控防护：被拦账号冷却 60 秒，期间不再打上游；有其它账号时自动切换重试；自检 5 秒节流。\n• 应用内更新：启动自动检查 + 设置页「版本与更新」，下载后校验 SHA-256 再交给系统安装。\n• 性能：账号令牌常驻内存，网关每条请求不再读盘 / 解密 Keystore。\n• 版本号重新从 0.0.1 开始，以后每次只加最后一位。"
+}
